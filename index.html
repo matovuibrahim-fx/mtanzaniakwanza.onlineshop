@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MTANZANIA KWANZA - Official Store</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Montserrat:wght@400;600;700&display=swap">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Roboto', sans-serif;
+        }
+        
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            background: linear-gradient(135deg, #1e6b52 0%, #2a9d8f 100%);
+            color: white;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .logo-icon {
+            font-size: 28px;
+        }
+        
+        .logo-text {
+            font-size: 24px;
+            font-weight: bold;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .logo-subtext {
+            font-size: 12px;
+            opacity: 0.9;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 25px;
+        }
+        
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: 500;
+            transition: color 0.3s;
+            position: relative;
+            padding: 5px 0;
+        }
+        
+        nav ul li a:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: #ffd166;
+            transition: width 0.3s;
+        }
+        
+        nav ul li a:hover:after {
+            width: 100%;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                        url('https://images.unsplash.com/photo-1592329347810-258d426d517b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNDAwIiB2aWV3Qm94PSIwIDAgODAwIDQwMCI+PHBhdGggZD0iTTAgMjAwIEMxMDAgMTUwIDMwMCAxMDAgNTAwIDIwMCBDNzAwIDMwMCA4MDAgMjUwIDgwMCAyMDAiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIyIiBmaWxsPSJub25lIiBvcGFjaXR5PSIwLjMiLz48cGF0aCBkPSJNMCAxNTAgQzE1MCAxMDAgMzUwIDUwIDUwMCAxNTAgQzcwMCAyNTAgODAwIDIwMCA4MDAgMTUwIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIgZmlsbD0ibm9uZSIgb3BhY2l0eT0iMC4zIi8+PHBhdGggZD0iTTAgMjUwIEMxMDAgMjAwIDMwMCAxNTAgNTAwIDI1MCBDNzAwIDM1MCA4MDAgMzAwIDgwMCAyNTAiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIyIiBmaWxsPSJub25lIiBvcGFjaXR5PSIwLjMiLz48Y2lyY2xlIGN4PSI3MCIgY3k9IjE4MCIgcj0iNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41Ii8+PGNpcmNsZSBjeD0iMTIwIiBjeT0iMjIwIiByPSIzIiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIwLjUiLz48Y2lyY2xlIGN4PSIyMDAiIGN5PSIxNTAiIHI9IjQiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuNSIvPjxjaXJjbGUgY3g9IjI4MCIgY3k9IjI0MCIgcj0iNiIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41Ii8+PGNpcmNsZSBjeD0iMzUwIiBjeT0iMTkwIiByPSI0IiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIwLjUiLz48Y2lyY2xlIGN4PSI0NTAiIGN5PSIyMjAiIHI9IjUiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuNSIvPjxjaXJjbGUgY3g9IjU0MCIgY3k9IjE2MCIgcj0iMyIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41Ii8+PGNpcmNsZSBjeD0iNjIwIiBjeT0iMjMwIiByPSI0IiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIwLjUiLz48Y2lyY2xlIGN4PSI3MDAiIGN5PSIxNzAiIHI9IjUiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuNSIvPjxjaXJjbGUgY3g9Ijc2MCIgY3k9IjIxMCIgcj0iMyIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41Ii8+PC9zdmc+');
+            background-position: bottom center;
+            background-repeat: no-repeat;
+            opacity: 0.5;
+            z-index: 1;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: #e76f51;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+        
+        .cta-button:hover {
+            background-color: #f4a261;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+        }
+        
+        /* Products Section */
+        .products {
+            padding: 80px 0;
+            background-color: #f8f9fa;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 2.5rem;
+            color: #264653;
+            position: relative;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(to right, #2a9d8f, #e9c46a);
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+        
+        .category-filter {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+        
+        .category-btn {
+            padding: 10px 20px;
+            background-color: white;
+            border: 2px solid #2a9d8f;
+            border-radius: 50px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .category-btn.active, .category-btn:hover {
+            background-color: #2a9d8f;
+            color: white;
+        }
+        
+        .sort-filter {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 40px;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .filter-options span {
+            background-color: #2a9d8f;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 50px;
+            font-weight: 500;
+            margin-right: 10px;
+        }
+        
+        .sort-options select {
+            padding: 10px 20px;
+            border: 1px solid #ddd;
+            border-radius: 50px;
+            font-size: 16px;
+            background-color: #f8f9fa;
+            cursor: pointer;
+        }
+        
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        
+        .product-card {
+            background-color: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        .product-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background-color: #e76f51;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 50px;
+            font-size: 12px;
+            font-weight: bold;
+            z-index: 10;
+        }
+        
+        .product-image {
+            height: 220px;
+            background: linear-gradient(45deg, #f8f9fa, #e9ecef);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        
+        .product-card:hover .product-image img {
+            transform: scale(1.05);
+        }
+        
+        .product-info {
+            padding: 25px;
+        }
+        
+        .product-title {
+            font-size: 20px;
+            margin-bottom: 12px;
+            color: #264653;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .product-price {
+            font-size: 22px;
+            font-weight: bold;
+            color: #2a9d8f;
+            margin-bottom: 15px;
+        }
+        
+        .product-options {
+            font-size: 14px;
+            color: #6c757d;
+            margin-bottom: 20px;
+        }
+        
+        .product-actions {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+        }
+        
+        .btn {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(to right, #2a9d8f, #1e6b52);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background: linear-gradient(to right, #1e6b52, #2a9d8f);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(42, 157, 143, 0.3);
+        }
+        
+        .btn-secondary {
+            background-color: #f8f9fa;
+            color: #264653;
+            border: 1px solid #dee2e6;
+        }
+        
+        .btn-secondary:hover {
+            background-color: #e9ecef;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+        }
+        
+        /* About Section */
+        .about {
+            padding: 80px 0;
+            background: linear-gradient(to bottom, #2a9d8f, #1e6b52);
+            color: white;
+            text-align: center;
+        }
+        
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .about h2 {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .about p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #264653;
+            color: white;
+            padding: 70px 0 20px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+        
+        .footer-section h3 {
+            font-size: 20px;
+            margin-bottom: 25px;
+            color: #e9c46a;
+            position: relative;
+            padding-bottom: 10px;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .footer-section h3:after {
+            content: '';
+            position: absolute;
+            width: 50px;
+            height: 3px;
+            background-color: #2a9d8f;
+            bottom: 0;
+            left: 0;
+            border-radius: 3px;
+        }
+        
+        .footer-section p, .footer-section a {
+            color: #adb5bd;
+            margin-bottom: 15px;
+            display: block;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-section a:hover {
+            color: #e9c46a;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .contact-icon {
+            font-size: 20px;
+            color: #2a9d8f;
+        }
+        
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-icons a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: #2a9d8f;
+            color: white;
+            border-radius: 50%;
+            font-size: 18px;
+            transition: all 0.3s;
+        }
+        
+        .social-icons a:hover {
+            background-color: #e9c46a;
+            transform: translateY(-3px);
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid #343a40;
+            color: #6c757d;
+            font-size: 14px;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .product-grid {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+                gap: 15px;
+            }
+            
+            nav ul {
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+            
+            nav ul li {
+                margin: 0 10px;
+            }
+            
+            .hero {
+                padding: 70px 20px;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            .sort-filter {
+                flex-direction: column;
+                gap: 15px;
+                align-items: flex-start;
+            }
+            
+            .product-actions {
+                flex-direction: column;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .footer-section h3:after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+            
+            .contact-item {
+                justify-content: center;
+            }
+            
+            .social-icons {
+                justify-content: center;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .logo-text {
+                font-size: 20px;
+            }
+            
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-tshirt"></i>
+                    </div>
+                    <div>
+                        <div class="logo-text">MTANZANIA KWANZA</div>
+                        <div class="logo-subtext">Official Merchandise Store</div>
+                    </div>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Catalogue</a></li>
+                        <li><a href="#">New Arrivals</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>MTANZANIA KWANZA Store</h1>
+                <p>Welcome to the official merchandise store featuring premium products that celebrate Tanzanian pride and culture.</p>
+                <a href="#products" class="cta-button">Shop Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <h2 class="section-title">Our Products</h2>
+            
+            <div class="category-filter">
+                <button class="category-btn active">All Products</button>
+                <button class="category-btn">T-Shirts</button>
+                <button class="category-btn">Caps</button>
+                <button class="category-btn">Keyholders</button>
+            </div>
+            
+            <div class="sort-filter">
+                <div class="filter-options">
+                    <span>Best Sellers</span>
+                    <span>New Arrivals</span>
+                </div>
+                <div class="sort-options">
+                    <select>
+                        <option>Sort by: Featured</option>
+                        <option>Price: Low to High</option>
+                        <option>Price: High to Low</option>
+                        <option>Most Popular</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="product-grid">
+                <!-- T-Shirt 1 -->
+                <div class="product-card">
+                    <div class="product-badge">Bestseller</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="MTANZANIA KWANZA Tee Black">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">MTANZANIA "KWANZA" Tee (Black)</h3>
+                        <p class="product-price">From TZS 25,000</p>
+                        <p class="product-options">Sizes: S, M, L, XL</p>
+                        <div class="product-actions">
+                            <button class="btn btn-primary"><i class="fas fa-shopping-cart"></i> Buy now</button>
+                            <button class="btn btn-secondary"><i class="fas fa-heart"></i> Wishlist</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- T-Shirt 2 -->
+                <div class="product-card">
+                    <div class="product-badge">New</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1562157873-818bc0726f68?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="MTANZANIA KWANZA Tee White">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">MTANZANIA "KWANZA" Tee (White)</h3>
+                        <p class="product-price">From TZS 25,000</p>
+                        <p class="product-options">Sizes: S, M, L, XL</p>
+                        <div class="product-actions">
+                            <button class="btn btn-primary"><i class="fas fa-shopping-cart"></i> Buy now</button>
+                            <button class="btn btn-secondary"><i class="fas fa-heart"></i> Wishlist</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- T-Shirt 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="MTANZANIA Pride Tee">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">MTANZANIA Pride Tee (Green)</h3>
+                        <p class="product-price">From TZS 28,000</p>
+                        <p class="product-options">Sizes: S, M, L, XL</p>
+                        <div class="product-actions">
+                            <button class="btn btn-primary"><i class="fas fa-shopping-cart"></i> Buy now</button>
+                            <button class="btn btn-secondary"><i class="fas fa-heart"></i> Wishlist</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Cap 1 -->
+                <div class="product-card">
+                    <div class="product-badge">Popular</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1575428652377-a2d80e2277fc?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="MTANZANIA Baseball Cap">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">MTANZANIA Baseball Cap</h3>
+                        <p class="product-price">From TZS 18,000</p>
+                        <p class="product-options">Colors: Blue, Green, Black</p>
+                        <div class="product-actions">
+                            <button class="btn btn-primary"><i class="fas fa-shopping-cart"></i> Buy now</button>
+                            <button class="btn btn-secondary"><i class="fas fa-heart"></i> Wishlist</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Cap 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1521369909029-1a53d531967f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Tanzania Flag Cap">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Tanzania Flag Cap</h3>
+                        <p class="product-price">From TZS 15,000</p>
+                        <p class="product-options">Adjustable strap</p>
+                        <div class="product-actions">
+                            <button class="btn btn-primary"><i class="fas fa-shopping-cart"></i> Buy now</button>
+                            <button class="btn btn-secondary"><i class="fas fa-heart"></i> Wishlist</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Keyholder 1 -->
+                <div class="product-card">
+                    <div class="product-badge">New</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1602526430785-3dd31edf6e56?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Tanzania Keyholder">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Tanzania Shape Keyholder</h3>
+                        <p class="product-price">From TZS 8,000</p>
+                        <p class="product-options">Metal & leather design</p>
+                        <div class="product-actions">
+                            <button class="btn btn-primary"><i class="fas fa-shopping-cart"></i> Buy now</button>
+                            <button class="btn btn-secondary"><i class="fas fa-heart"></i> Wishlist</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Keyholder 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1588208570335-8d00e5cb2f90?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Zanzibar Keyholder">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Zanzibar Keyholder</h3>
+                        <p class="product-price">From TZS 7,500</p>
+                        <p class="product-options">Wooden design</p>
+                        <div class="product-actions">
+                            <button class="btn btn-primary"><i class="fas fa-shopping-cart"></i> Buy now</button>
+                            <button class="btn btn-secondary"><i class="fas fa-heart"></i> Wishlist</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- T-Shirt 4 -->
+                <div class="product-card">
+                    <div class="product-badge">Limited</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Kilimanjaro Tee">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Kilimanjaro Summit Tee</h3>
+                        <p class="product-price">From TZS 30,000</p>
+                        <p class="product-options">Sizes: M, L, XL, XXL</p>
+                        <div class="product-actions">
+                            <button class="btn btn-primary"><i class="fas fa-shopping-cart"></i> Buy now</button>
+                            <button class="btn btn-secondary"><i class="fas fa-heart"></i> Wishlist</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="container">
+            <div class="about-content">
+                <h2>About MTANZANIA KWANZA</h2>
+                <p>We are a Tanzanian-owned brand dedicated to creating high-quality merchandise that celebrates our rich culture, heritage, and national pride. Each product is carefully designed and crafted to represent the spirit of Tanzania.</p>
+                <p>Our mission is to provide premium products that allow Tanzanians and friends of Tanzania worldwide to showcase their pride and connection to this beautiful nation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MTANZANIA KWANZA</h3>
+                    <p>We are a Tanzanian-owned brand dedicated to creating high-quality merchandise that celebrates our rich culture and national pride.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="#">Catalogue</a>
+                    <a href="#">New Arrivals</a>
+                    <a href="#">Best Sellers</a>
+                    <a href="#">Special Offers</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>+255685722217</div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>info@mtanzaniakwanza.com</div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>Dar es Salaam, Tanzania</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for updates on new products and special offers.</p>
+                    <form>
+                        <input type="email" placeholder="Your email address" style="padding: 12px; width: 100%; border-radius: 8px; border: none; margin-bottom: 10px;">
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 MTANZANIA KWANZA. All rights reserved. | Privacy Policy | Terms of use | Refunds & Returns</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple JavaScript for interactive elements
+        document.addEventListener('DOMContentLoaded', function() {
+            const buyButtons = document.querySelectorAll('.btn-primary');
+            const wishlistButtons = document.querySelectorAll('.btn-secondary');
+            const categoryButtons = document.querySelectorAll('.category-btn');
+            
+            buyButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    alert('Product added to cart! Proceeding to checkout.');
+                });
+            });
+            
+            wishlistButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    this.innerHTML = '<i class="fas fa-check"></i> Added';
+                    this.style.backgroundColor = '#2a9d8f';
+                    this.style.color = 'white';
+                    setTimeout(() => {
+                        this.innerHTML = '<i class="fas fa-heart"></i> Wishlist';
+                        this.style.backgroundColor = '';
+                        this.style.color = '';
+                    }, 2000);
+                });
+            });
+            
+            categoryButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    categoryButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
